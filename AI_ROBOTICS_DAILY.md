@@ -1,4 +1,4 @@
-# AI & 机器人 技术热点日报（2026-12-01 17:47 UTC）
+# AI & 机器人 技术热点日报（2026-12-02 23:02 UTC）
 
 
 > 来源包含：arXiv（cs.AI/cs.RO）、OpenAI/DeepMind/Google/Meta/NVIDIA、IEEE Spectrum Robotics、The Robot Report 等官方/媒体 RSS，以及按关键词/Topic 过滤的 GitHub Trending。
@@ -10,50 +10,16 @@
 
 |---|---|---|
 
+| 2026-12-02 20:00 | [The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence) | openai.com |
+| 2026-12-02 17:34 | [Enchanted Tools enters liquidation, seeks buyer](https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/) | www.therobotreport.com |
+| 2026-12-02 13:00 | [RealSense left one big company. Why is it joining another?](https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/) | www.therobotreport.com |
+| 2026-12-02 01:05 | [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](https://openai.com/index/expanding-our-salesforce-partnership) | openai.com |
+| 2026-12-02 00:00 | [Bringing dots to more people in ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) | openai.com |
+| 2026-12-01 19:59 | [Top 10 robotics stories of November 2026](https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/) | www.therobotreport.com |
 | 2026-12-01 17:08 | [Proception takes hands-first approach with Pro-1 robot](https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/) | www.therobotreport.com |
 | 2026-12-01 17:00 | [CellGemma: Predicting cell responses to help accelerate cancer research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) | blog.google |
 | 2026-12-01 16:30 | [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026) | openai.com |
 | 2026-12-01 05:34 | [How Generative Bionics built a humanoid robot in six months](https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/) | www.therobotreport.com |
-| 2026-12-01 05:00 | [Toward Social World Models: Emergent Stories and Playable Cinematic Worlds](https://arxiv.org/abs/2611.35062) | export.arxiv.org |
-| 2026-12-01 05:00 | [After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner](https://arxiv.org/abs/2611.35069) | export.arxiv.org |
-| 2026-12-01 05:00 | [Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems](https://arxiv.org/abs/2611.35150) | export.arxiv.org |
-| 2026-12-01 05:00 | [A Preregistered Replication of TreeOPSD on Qwen3-4B](https://arxiv.org/abs/2611.35156) | export.arxiv.org |
-| 2026-12-01 05:00 | [Alphabet-Sequence Analogical Reasoning Across Large Language Models](https://arxiv.org/abs/2611.35158) | export.arxiv.org |
-| 2026-12-01 05:00 | [ForecastBench-Sim: Forecasting Simulated Worlds](https://arxiv.org/abs/2611.35160) | export.arxiv.org |
-| 2026-12-01 05:00 | [Silicon Formalism: Rules, Standards, and Judge AI](https://arxiv.org/abs/2611.35183) | export.arxiv.org |
-| 2026-12-01 05:00 | [Judge AI: A Case-Study of Large Language Models as Judges](https://arxiv.org/abs/2611.35187) | export.arxiv.org |
-| 2026-12-01 05:00 | [From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions](https://arxiv.org/abs/2611.35233) | export.arxiv.org |
-| 2026-12-01 05:00 | [Explaining Process, Instrument and Data-Path Causes in Plain Language: Local Language Models That Use Detector Decisions](https://arxiv.org/abs/2611.35247) | export.arxiv.org |
-| 2026-12-01 05:00 | [Creativity and Hallucinations Share Mechanisms in LLMs](https://arxiv.org/abs/2611.35273) | export.arxiv.org |
-| 2026-12-01 05:00 | [Prompt Optimization Makes Reward Hacking Legible](https://arxiv.org/abs/2611.35282) | export.arxiv.org |
-| 2026-12-01 05:00 | [StrikeTwice: Reusable Graph Representations for Path Prediction](https://arxiv.org/abs/2611.35308) | export.arxiv.org |
-| 2026-12-01 05:00 | [An agentic system for automated evidence-grounded echocardiography interpretation](https://arxiv.org/abs/2611.35311) | export.arxiv.org |
-| 2026-12-01 05:00 | [Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes](https://arxiv.org/abs/2611.35363) | export.arxiv.org |
-| 2026-12-01 05:00 | [Customer Segmentation and Purchase Prediction Using Explainable AI](https://arxiv.org/abs/2611.35373) | export.arxiv.org |
-| 2026-12-01 05:00 | [Statistical Guarantees for Probabilistic Circuit Parameter Learning](https://arxiv.org/abs/2611.35434) | export.arxiv.org |
-| 2026-12-01 05:00 | [Noise-Enabled Event-Domain Computing for Memristive Neural Hardware](https://arxiv.org/abs/2611.35442) | export.arxiv.org |
-| 2026-12-01 05:00 | [When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory](https://arxiv.org/abs/2611.35443) | export.arxiv.org |
-| 2026-12-01 05:00 | [TASTE: Time-Aware Sequential Evidence Selection with Adaptive Stopping for Time-Sensitive Question Answering](https://arxiv.org/abs/2611.35454) | export.arxiv.org |
-| 2026-12-01 05:00 | [FINDER: Studying and Repairing What Test-Time Learning Changes in Deep-Research Agents](https://arxiv.org/abs/2611.35455) | export.arxiv.org |
-| 2026-12-01 05:00 | [TIDIER: Text-to-Image Alignment via Knowledge- Guided Hate Detection, InterprEtation, and Repair](https://arxiv.org/abs/2611.35485) | export.arxiv.org |
-| 2026-12-01 05:00 | [AI writing on social media is associated with greater engagement and productivity](https://arxiv.org/abs/2611.35492) | export.arxiv.org |
-| 2026-12-01 05:00 | [When Accuracy Is Not Enough: Evaluating Trustworthiness in High-Stakes Lease Interpretation](https://arxiv.org/abs/2611.35494) | export.arxiv.org |
-| 2026-12-01 05:00 | [A Graph Learning Approach for Network-Wide Real-Time Traffic Flow Prediction During Wildfire Evacuations](https://arxiv.org/abs/2611.35566) | export.arxiv.org |
-| 2026-12-01 05:00 | [DATUM: A System of Syntactic Kernel and Semantic Wrapper for Trustworthy LLM Spatial Reasoning](https://arxiv.org/abs/2611.35600) | export.arxiv.org |
-| 2026-12-01 05:00 | [Automated Grading of Handwritten Assessments with Multimodal Large Language Models: Methodology and Empirical Evaluation](https://arxiv.org/abs/2611.35608) | export.arxiv.org |
-| 2026-12-01 05:00 | [GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects](https://arxiv.org/abs/2611.35635) | export.arxiv.org |
-| 2026-12-01 05:00 | [LongBusBench: Benchmarking LLM Agents for Long-Horizon Bus Control](https://arxiv.org/abs/2611.35645) | export.arxiv.org |
-| 2026-12-01 05:00 | [EvoScore: LLM-Guided Evolutionary Program Search for Online Two-Dimensional Strip-Packing Heuristics](https://arxiv.org/abs/2611.35655) | export.arxiv.org |
-| 2026-12-01 05:00 | [Lightweight Restraints for Powerful Agents: AI Control Monitors That Decide in One Forward Pass](https://arxiv.org/abs/2611.35673) | export.arxiv.org |
-| 2026-12-01 05:00 | [MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory](https://arxiv.org/abs/2611.35688) | export.arxiv.org |
-| 2026-12-01 05:00 | [VGR-Searcher: Enhancing Visually Grounded Reasoning for Multimodal Search Agents](https://arxiv.org/abs/2611.35691) | export.arxiv.org |
-| 2026-12-01 05:00 | [From Watching to Playing: Auto-Playing Video Games with a Self-Constructed Code World Model](https://arxiv.org/abs/2611.35702) | export.arxiv.org |
-| 2026-12-01 05:00 | [TIMA: Test-Time Internalization for Agentic Memory](https://arxiv.org/abs/2611.35707) | export.arxiv.org |
-| 2026-12-01 05:00 | [The Cost of Failure: Quantifying the Downstream Impact of Error Histories in LLM Agents](https://arxiv.org/abs/2611.35727) | export.arxiv.org |
-| 2026-12-01 05:00 | [One-Bit Estimators via the Balanced Fast Johnson-Lindenstrauss Transform](https://arxiv.org/abs/2611.35730) | export.arxiv.org |
-| 2026-12-01 05:00 | [Concept vectors reflect only the symmetric part of the conceptual structure of mathematics](https://arxiv.org/abs/2611.35747) | export.arxiv.org |
-| 2026-12-01 05:00 | [CommitQuant: Commitment-Aware Quantization for Multimodal Diffusion Language Models](https://arxiv.org/abs/2611.35760) | export.arxiv.org |
-| 2026-12-01 05:00 | [Fine-MFA: Towards Fine-grained Failure Attribution for Multimodal Agents](https://arxiv.org/abs/2611.35768) | export.arxiv.org |
 | 2026-11-30 21:27 | [MassRobotics, AWS, NVIDIA seeking physical AI startups](https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/) | www.therobotreport.com |
 | 2026-11-30 21:04 | [China imposes export controls on robotics](https://www.therobotreport.com/china-imposes-export-controls-on-robotics/) | www.therobotreport.com |
 | 2026-11-30 18:22 | [Why humanoids need more than position feedback](https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/) | www.therobotreport.com |
@@ -70,6 +36,40 @@
 | 2026-11-24 19:30 | [We’re launching Humanity’s First Exam and a Kaggle hackathon to test LLM reliability.](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/) | blog.google |
 | 2026-11-24 18:03 | [Robotics Summit 2027 opens call for speakers](https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/) | www.therobotreport.com |
 | 2026-11-24 16:00 | [How Gemini is changing the game for Golden State's organization and fans.](https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/) | blog.google |
+| 2026-11-24 14:48 | [SoftBank acquires Marc Raibert’s Robotics and AI Institute](https://www.therobotreport.com/softbank-acquires-marc-raiberts-robotics-and-ai-institute/) | www.therobotreport.com |
+| 2026-11-24 13:00 | [GPT-6 models demonstrate intrinsic protein-design capabilities](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities) | openai.com |
+| 2026-11-24 11:00 | [Searching for distant planets with Astra](https://openai.com/index/searching-for-distant-planets-with-astra) | openai.com |
+| 2026-11-24 00:00 | [How Intentful uses dots to make more time for growth](https://openai.com/business/customer-stories/intentful-dots) | openai.com |
+| 2026-11-24 00:00 | [Clay helps sales teams win with Codex and ChatGPT](https://openai.com/business/customer-stories/clay-plugins-openai) | openai.com |
+| 2026-11-24 00:00 | [How iFood scales coding agents across 15,000 repositories](https://openai.com/business/customer-stories/ifood) | openai.com |
+| 2026-11-23 21:20 | [OpenAI and Cisco introduce Shirudo](https://openai.com/index/introducing-shirudo) | openai.com |
+| 2026-11-23 20:29 | [How does Orchard AI fit into John Deere’s technology portfolio?](https://www.therobotreport.com/how-does-orchard-ai-fit-into-john-deeres-technology-portfolio/) | www.therobotreport.com |
+| 2026-11-23 17:00 | [A more tailored Google Search that’s uniquely yours](https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/) | blog.google |
+| 2026-11-23 08:00 | [Connected intelligence for in-house legal](https://openai.com/business/learn/connected-intelligence-for-in-house-legal) | openai.com |
+| 2026-11-23 08:00 | [Richpanel helps companies automate 50% of support in 30 days](https://openai.com/business/customer-stories/richpanel-ai-customer-support) | openai.com |
+| 2026-11-22 00:00 | [Perplexity and Intelligence](https://openai.com/index/perplexity-and-intelligence) | openai.com |
+| 2026-11-20 17:30 | [Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces](https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor) | spectrum.ieee.org |
+| 2026-11-20 10:00 | [Combatting adversarial distillation](https://openai.com/index/combatting-adversarial-distillation) | openai.com |
+| 2026-11-20 00:00 | [Hebbia sees improvements in financial research with GPT-6 Astra](https://openai.com/business/customer-stories/hebbia) | openai.com |
+| 2026-11-20 00:00 | [Can AI help scientists identify promising drug candidates?](https://openai.com/index/introducing-medchembench) | openai.com |
+| 2026-11-19 18:00 | [Introducing Tool Retrieval in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/) | blog.google |
+| 2026-11-19 17:00 | [Genie 4 is now available on the Gemini API.](https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/) | blog.google |
+| 2026-11-19 17:00 | [Walter Isaacson on curiosity and creativity in the AI age.](https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/) | blog.google |
+| 2026-11-19 08:00 | [How OpenAI’s Performance Factory keeps ChatGPT fast](https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast) | openai.com |
+| 2026-11-19 00:00 | [Deploying Daybreak Red](https://openai.com/business/learn/deploying-daybreak-red) | openai.com |
+| 2026-11-19 00:00 | [See PR scans in action](https://openai.com/business/learn/pr-scans-demo) | openai.com |
+| 2026-11-19 00:00 | [Get started with Daybreak Blue](https://openai.com/business/learn/daybreak-blue-onboarding-demo) | openai.com |
+| 2026-11-19 00:00 | [Explore the Codex Security Plugin](https://openai.com/business/learn/codex-security-plugin-demo) | openai.com |
+| 2026-11-18 18:00 | [Genie 4 is now available](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/) | blog.google |
+| 2026-11-18 17:00 | [The Gemini app is now available on lower-memory Android devices.](https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/) | blog.google |
+| 2026-11-18 10:00 | [The Silent Consensus](https://openai.com/index/the-silent-consensus) | openai.com |
+| 2026-11-18 08:00 | [How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise](https://openai.com/business/customer-stories/sumitomo-life) | openai.com |
+| 2026-11-18 08:00 | [Research acceleration: The jagged frontier](https://openai.com/index/research-acceleration-jagged-frontier) | openai.com |
+| 2026-11-18 08:00 | [Inside the Codex sandbox](https://openai.com/index/inside-the-codex-sandbox) | openai.com |
+| 2026-11-18 06:00 | [Managing frontier AI risk: From training to deployment](https://openai.com/index/managing-frontier-ai-risk) | openai.com |
+| 2026-11-18 00:00 | [Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT](https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership) | openai.com |
+| 2026-11-18 00:00 | [Advancing chip design with OpenAI models](https://openai.com/index/advancing-chip-design-with-our-models) | openai.com |
+| 2026-11-17 22:00 | [How genome mapping can help researchers better understand disease](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-disease-research/) | blog.google |
 
 
 ## ⭐ GitHub Trending（Daily，AI/机器人过滤）
@@ -128,7 +128,7 @@
       last30days-skill  
 
     
-      AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary |
+      The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources. |
 | 4 | [sponsors/mjmirza](https://github.com/sponsors/mjmirza) | Sponsor
     
   
@@ -217,7 +217,7 @@
       last30days-skill  
 
     
-      AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary |
+      The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources. |
 | 3 | [login?return_to=%2Fdream-num%2Funiver" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:543101941,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=weekly&quot;,&quot;user_id&quot;:null}}](https://github.com/login?return_to=%2Fdream-num%2Funiver" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:543101941,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=weekly&quot;,&quot;user_id&quot;:null}}) | Star
 
 
