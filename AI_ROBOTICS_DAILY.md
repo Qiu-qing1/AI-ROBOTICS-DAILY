@@ -1,4 +1,4 @@
-# AI & 机器人 技术热点日报（2026-12-09 13:14 UTC）
+# AI & 机器人 技术热点日报（2026-12-10 15:42 UTC）
 
 
 > 来源包含：arXiv（cs.AI/cs.RO）、OpenAI/DeepMind/Google/Meta/NVIDIA、IEEE Spectrum Robotics、The Robot Report 等官方/媒体 RSS，以及按关键词/Topic 过滤的 GitHub Trending。
@@ -10,66 +10,66 @@
 
 |---|---|---|
 
-| 2026-12-09 05:00 | [Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy](https://arxiv.org/abs/2612.11759) | export.arxiv.org |
-| 2026-12-09 05:00 | [Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes](https://arxiv.org/abs/2612.11765) | export.arxiv.org |
-| 2026-12-09 05:00 | [Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance](https://arxiv.org/abs/2612.11766) | export.arxiv.org |
-| 2026-12-09 05:00 | [Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking](https://arxiv.org/abs/2612.11771) | export.arxiv.org |
-| 2026-12-09 05:00 | [Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture](https://arxiv.org/abs/2612.11820) | export.arxiv.org |
-| 2026-12-09 05:00 | [Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails](https://arxiv.org/abs/2612.11826) | export.arxiv.org |
-| 2026-12-09 05:00 | [Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization](https://arxiv.org/abs/2612.11856) | export.arxiv.org |
-| 2026-12-09 05:00 | [Can Large Language Models Pilot UAVs? A Capability-Boundary Study](https://arxiv.org/abs/2612.11870) | export.arxiv.org |
-| 2026-12-09 05:00 | [Infant Cry Detection In Noisy Environment Using Blueprint Separable Convolutions and Time-Frequency Recurrent Neural Network](https://arxiv.org/abs/2508.19308) | export.arxiv.org |
-| 2026-12-09 05:00 | [Late Activation: A Better Reward-Diversity Trade-off for RL-Tuned Flow Models](https://arxiv.org/abs/2612.02142) | export.arxiv.org |
-| 2026-12-09 05:00 | [Arrow as Anchor: Inductive-Bias Guided Reaction Parsing for Chemical Diagrams](https://arxiv.org/abs/2612.09038) | export.arxiv.org |
-| 2026-12-09 05:00 | [Coarse complexity hides long-lived memory in confined non-commutative random walks](https://arxiv.org/abs/2612.09719) | export.arxiv.org |
-| 2026-12-09 05:00 | [STP: A Parameter-level Sharing CFD Surrogate Model for Steady and Transient Tasks](https://arxiv.org/abs/2612.11738) | export.arxiv.org |
-| 2026-12-09 05:00 | [Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings](https://arxiv.org/abs/2612.11742) | export.arxiv.org |
-| 2026-12-09 05:00 | [Does an Agent Reason in Language? Lessons from Adult Lesions for Evaluation](https://arxiv.org/abs/2612.11743) | export.arxiv.org |
-| 2026-12-09 05:00 | [Decision Models on Bengali: Accuracy, Calibration and Robustness to Romanization](https://arxiv.org/abs/2612.11745) | export.arxiv.org |
-| 2026-12-09 05:00 | [PreReviewBench: Benchmarking LLMs for Editorial Desk Screening in Scholarly Publishing](https://arxiv.org/abs/2612.11746) | export.arxiv.org |
-| 2026-12-09 05:00 | [IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents](https://arxiv.org/abs/2612.11747) | export.arxiv.org |
-| 2026-12-09 05:00 | [A Comparative Analysis of Few-Shot Learning Models for Text-Based Diagnosis of Crop Pests and Diseases in Ghana](https://arxiv.org/abs/2612.11748) | export.arxiv.org |
-| 2026-12-09 05:00 | [Overlap-Aware Soft-InfoNCE for Fine-Grained Emotion Classification](https://arxiv.org/abs/2612.11754) | export.arxiv.org |
-| 2026-12-09 05:00 | [NL2FullStack: Evaluating Data Modeling and Full-Stack Application Generation from Natural Language](https://arxiv.org/abs/2612.11756) | export.arxiv.org |
-| 2026-12-09 05:00 | [Outperforming Imperfect Demonstrator: Investigating Preference Integration in Adversarial Imitation Learning](https://arxiv.org/abs/2612.11761) | export.arxiv.org |
-| 2026-12-09 05:00 | [Accelerating Streaming Data for AI with an Intelligent Memory Fabric](https://arxiv.org/abs/2612.11762) | export.arxiv.org |
-| 2026-12-09 05:00 | [Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents](https://arxiv.org/abs/2612.11767) | export.arxiv.org |
-| 2026-12-09 05:00 | [Just Add Noise: Renoise-Denoise is a Universal Primitive for Generative Control](https://arxiv.org/abs/2612.11776) | export.arxiv.org |
-| 2026-12-09 05:00 | [Partial backpropagation for efficient neural network training and adaptation](https://arxiv.org/abs/2612.11777) | export.arxiv.org |
-| 2026-12-09 05:00 | [A Large-Scale Characterization of Human-Driven Agentic Workloads](https://arxiv.org/abs/2612.11778) | export.arxiv.org |
-| 2026-12-09 05:00 | [A Multi-modal Framework for Analyzing Factors of Advertisement Liking and Prediction of Purchase Intent Through Emotionomics](https://arxiv.org/abs/2612.11783) | export.arxiv.org |
-| 2026-12-09 05:00 | [Interpretable Specifications for Sequential Refinement of LLM Output](https://arxiv.org/abs/2612.11784) | export.arxiv.org |
-| 2026-12-09 05:00 | [fihrIA-ASR: State-of-the-Art Speech Recognition and Semantic Evaluation for Moroccan Darija](https://arxiv.org/abs/2612.11785) | export.arxiv.org |
-| 2026-12-09 05:00 | [Breadth or Depth? Toward Adaptive Search in Reflective Prompt Optimization](https://arxiv.org/abs/2612.11786) | export.arxiv.org |
-| 2026-12-09 05:00 | [Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents](https://arxiv.org/abs/2612.11787) | export.arxiv.org |
-| 2026-12-09 05:00 | [Not Every Workflow Helps: Discover, Verify, and Assemble Workflows for Agentic RAG](https://arxiv.org/abs/2612.11788) | export.arxiv.org |
-| 2026-12-09 05:00 | [APPv2: Adaptive Patch Tokenization for Joint Operator Learning of Ship Flow and Hull Pressure](https://arxiv.org/abs/2612.11789) | export.arxiv.org |
-| 2026-12-09 05:00 | [Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models](https://arxiv.org/abs/2612.11792) | export.arxiv.org |
-| 2026-12-09 05:00 | [ECO: Evidence-Centric Optimization for Robust Reasoning under Joint Audio-Visual Corruption](https://arxiv.org/abs/2612.11808) | export.arxiv.org |
-| 2026-12-09 05:00 | [Active Speaker Detection in Crowded Collaborative Classroom Environments](https://arxiv.org/abs/2612.11818) | export.arxiv.org |
-| 2026-12-09 05:00 | [BC100-MultiSet: A Dataset and Multi-Task Framework for H&E-based Breast Cancer Biomarker Prediction with Nuclear Maps for Morphological Interpretation](https://arxiv.org/abs/2612.11823) | export.arxiv.org |
-| 2026-12-09 05:00 | [Beyond Scalar Fitness: Counterfactual Feedback for LLM-Driven Automated Heuristic Design](https://arxiv.org/abs/2612.11831) | export.arxiv.org |
-| 2026-12-09 05:00 | [Distillation, Organizational Weakness, and the Lag of Chinese AI Developers: ByteDance as a Case Study](https://arxiv.org/abs/2612.11833) | export.arxiv.org |
-| 2026-12-09 05:00 | [Awomo-0.5 Technical Report](https://arxiv.org/abs/2612.11741) | export.arxiv.org |
-| 2026-12-09 05:00 | [ThermoWeaver: Thermal Data Policies for Task-Valid Manipulation Data](https://arxiv.org/abs/2612.11780) | export.arxiv.org |
-| 2026-12-09 05:00 | [Scaling Quadruped World Models: A 120-Million-Parameter Predictive Model of the Unitree Go2](https://arxiv.org/abs/2612.11790) | export.arxiv.org |
-| 2026-12-09 05:00 | [RoT-WAM: Refinement of Transitions for World-Action Models](https://arxiv.org/abs/2612.11791) | export.arxiv.org |
-| 2026-12-09 05:00 | [StateWAM: Persistent World State for World Action Models](https://arxiv.org/abs/2612.11841) | export.arxiv.org |
-| 2026-12-09 05:00 | [WorldTruth: Benchmarking Failure Fidelity in Robotic World Models](https://arxiv.org/abs/2612.11851) | export.arxiv.org |
-| 2026-12-09 05:00 | [Unified SE(3) Whole-Body Trajectory Optimization and Command-Adjustable Agile Motion Imitation for Wheeled-Quadruped Robots](https://arxiv.org/abs/2612.11864) | export.arxiv.org |
-| 2026-12-09 05:00 | [Watching the Demo, or Ignoring It? Demonstration-Faithful In-Context Imitation for World Action Models](https://arxiv.org/abs/2612.11911) | export.arxiv.org |
-| 2026-12-09 05:00 | [PhysQuant: A Study of Quantitative Physical Understanding, Control, and Planning in Vision-Language-Action Models](https://arxiv.org/abs/2612.11964) | export.arxiv.org |
-| 2026-12-09 05:00 | [Personalized Adaptation of a Simulation-Learned Hip Exoskeleton Controller with Human-in-the-loop Optimization to Improve Gait Symmetry](https://arxiv.org/abs/2612.11969) | export.arxiv.org |
-| 2026-12-09 05:00 | [HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks](https://arxiv.org/abs/2612.11989) | export.arxiv.org |
-| 2026-12-09 05:00 | [Glance to Update, One Pass to Decide: Real-Time Vision-Language-Action Models for Autonomous Driving](https://arxiv.org/abs/2612.12009) | export.arxiv.org |
-| 2026-12-09 05:00 | [Kinodynamic Motion Diffusion via Temporal-Difference Learning](https://arxiv.org/abs/2612.12040) | export.arxiv.org |
-| 2026-12-09 05:00 | [Same Planned Downtime, Different Risk: Communication Outage Timing in Robot Swarms](https://arxiv.org/abs/2612.12046) | export.arxiv.org |
-| 2026-12-09 05:00 | [Toward Snake-Like Magnetic Microrobots: Fabrication and Assembly of Rigid-Jointed and Compliant Modular Chains](https://arxiv.org/abs/2612.12058) | export.arxiv.org |
-| 2026-12-09 05:00 | [RoboCommons: Open, Evolving Evaluation for Generalist Robot Policies](https://arxiv.org/abs/2612.12064) | export.arxiv.org |
-| 2026-12-09 05:00 | [Fully On-Board: Real-Time Multimodal VLA Navigation on Embedded Hardware](https://arxiv.org/abs/2612.12066) | export.arxiv.org |
-| 2026-12-09 05:00 | [HSGC-Explore: Incremental Hierarchical Scene Graph Completion for Embodied Exploration](https://arxiv.org/abs/2612.12086) | export.arxiv.org |
-| 2026-12-09 05:00 | [Rehearse, Then Act: Safe, Constrained Long-Horizon Manipulation with a Digital Twin](https://arxiv.org/abs/2612.12095) | export.arxiv.org |
-| 2026-12-09 05:00 | [FireNav: A Physics-Grounded Benchmark for Cooperative Multi-Agent Navigation in Dynamic Indoor Fire Environments](https://arxiv.org/abs/2612.12106) | export.arxiv.org |
+| 2026-12-10 15:00 | [Investing in San Francisco](https://openai.com/index/investing-in-san-francisco-housing) | openai.com |
+| 2026-12-10 14:00 | [Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders) | openai.com |
+| 2026-12-10 05:00 | [A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation](https://arxiv.org/abs/2612.13797) | export.arxiv.org |
+| 2026-12-10 05:00 | [Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations](https://arxiv.org/abs/2612.13798) | export.arxiv.org |
+| 2026-12-10 05:00 | [SDGYM Benchmarking generative relational models for synthetic data generation](https://arxiv.org/abs/2612.13814) | export.arxiv.org |
+| 2026-12-10 05:00 | [Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference](https://arxiv.org/abs/2612.13878) | export.arxiv.org |
+| 2026-12-10 05:00 | [git-signoff: Bringing Human Accountability Back to Agent-Powered Research](https://arxiv.org/abs/2612.13894) | export.arxiv.org |
+| 2026-12-10 05:00 | [ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum](https://arxiv.org/abs/2612.13901) | export.arxiv.org |
+| 2026-12-10 05:00 | [PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?](https://arxiv.org/abs/2612.13924) | export.arxiv.org |
+| 2026-12-10 05:00 | [DTLPAC: Arithmetic Circuit for Scalable Decision-Theoretic Logic Programming](https://arxiv.org/abs/2612.13959) | export.arxiv.org |
+| 2026-12-10 05:00 | [Aldebaran: Algorithm-system Co-design via Micro-cluster Balancing and Adaptive Query Searching for Retrieval-Augmented Generation](https://arxiv.org/abs/2612.13965) | export.arxiv.org |
+| 2026-12-10 05:00 | [Choosing the Second Check: Provenance-Guided Verification for AI Agents](https://arxiv.org/abs/2612.13974) | export.arxiv.org |
+| 2026-12-10 05:00 | [RubricShift: How Observing Outputs Changes Visual Generation Evaluation](https://arxiv.org/abs/2612.14003) | export.arxiv.org |
+| 2026-12-10 05:00 | [DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents](https://arxiv.org/abs/2612.14029) | export.arxiv.org |
+| 2026-12-10 05:00 | [ParetoPush: Expanding the Accuracy-Efficiency Frontier of Search Agents Beyond Their Natural Rollouts](https://arxiv.org/abs/2612.14034) | export.arxiv.org |
+| 2026-12-10 05:00 | [Locking and Unlocking Modules: Contextual Inference From Motor Learning for Adaptive Agents](https://arxiv.org/abs/2612.14069) | export.arxiv.org |
+| 2026-12-10 05:00 | [Creation Method of Komorebi Design Using Deep Learning and Evolutionary Algorithm](https://arxiv.org/abs/2612.14083) | export.arxiv.org |
+| 2026-12-10 05:00 | [Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies](https://arxiv.org/abs/2612.14093) | export.arxiv.org |
+| 2026-12-10 05:00 | [Budget-Conditioned Operator Scheduling for Language Model Program Search](https://arxiv.org/abs/2612.14209) | export.arxiv.org |
+| 2026-12-10 05:00 | [TMerge: Serializable Execution for Concurrent AI Agents at Parallel Speed](https://arxiv.org/abs/2612.14219) | export.arxiv.org |
+| 2026-12-10 05:00 | [CEPlace: Nonsmooth Global Placement via Collapse-Expand Alternation](https://arxiv.org/abs/2612.14236) | export.arxiv.org |
+| 2026-12-10 05:00 | [Rolling KV Caches for Efficient Streaming Inference of Time-Series Foundation Models](https://arxiv.org/abs/2612.14237) | export.arxiv.org |
+| 2026-12-10 05:00 | [ATLAS: Agentic Template-Centric Log Search for Interactive Root Cause Analysis](https://arxiv.org/abs/2612.14245) | export.arxiv.org |
+| 2026-12-10 05:00 | [Anymotion: A Dataset, Benchmark, and Baseline for Controllable Human Motion Editing](https://arxiv.org/abs/2612.14282) | export.arxiv.org |
+| 2026-12-10 05:00 | [Layout Complexity Does Not Predict Extraction Loss: A Pre-Registered Test of a Routing Signal for Small and Large Language Models](https://arxiv.org/abs/2612.14284) | export.arxiv.org |
+| 2026-12-10 05:00 | [Collision Avoidance Driving Behavior Reference Models (CA-DBRMs): An emerging safety tool for ADS researchers, developers and regulators](https://arxiv.org/abs/2612.14304) | export.arxiv.org |
+| 2026-12-10 05:00 | [Perturbation-Prior Routing Regularization for Sparse Visual Expert Adapters](https://arxiv.org/abs/2612.14334) | export.arxiv.org |
+| 2026-12-10 05:00 | [RayWrist: Geometry-Guided Wrist-Token Completion for Frozen Vision-Language-Action Models](https://arxiv.org/abs/2612.14342) | export.arxiv.org |
+| 2026-12-10 05:00 | [GMM-RAG:A Cross-Modal Retrieval-Augmented Generation Framework via Graph Enhancement and Unified Multimodal Embedding](https://arxiv.org/abs/2612.14382) | export.arxiv.org |
+| 2026-12-10 05:00 | [Adaptive Policy Orchestration Across Temporal Boundaries in BVR Air-Combat Simulation](https://arxiv.org/abs/2612.14393) | export.arxiv.org |
+| 2026-12-10 05:00 | [HiDraft: Long Context Speculative Decoding with Hierarchical Drafter KV](https://arxiv.org/abs/2612.14420) | export.arxiv.org |
+| 2026-12-10 05:00 | [SATO: A Scheduling Harness for Turning SOPs into Single-Worker Work Orders](https://arxiv.org/abs/2612.14434) | export.arxiv.org |
+| 2026-12-10 05:00 | [Beyond Closed Vocabularies:A Benchmark for Continual Knowledge Tracing](https://arxiv.org/abs/2612.14457) | export.arxiv.org |
+| 2026-12-10 05:00 | [Physics-Informed Fine-Grained Alignment for Structure Elucidation in Mass Spectrometry](https://arxiv.org/abs/2612.14462) | export.arxiv.org |
+| 2026-12-10 05:00 | [Find the Structure, Solve the PDE: Autonomous Reasoning in High Dimensions](https://arxiv.org/abs/2612.14471) | export.arxiv.org |
+| 2026-12-10 05:00 | [HeteroGS : Heterogeneous GPU-DLA Acceleration for Real-Time 3D Gaussian Splatting on Edge Devices](https://arxiv.org/abs/2612.14477) | export.arxiv.org |
+| 2026-12-10 05:00 | [Graph-grounded LLM Agent for Self-evolving Analog Testbench Generation](https://arxiv.org/abs/2612.14480) | export.arxiv.org |
+| 2026-12-10 05:00 | [Residual Thinking Injection: Rethinking Soft Token Signals for LLM Reasoning Enhancement](https://arxiv.org/abs/2612.14564) | export.arxiv.org |
+| 2026-12-10 05:00 | [GeoHyper: A Geometry-Constrained Hypernetwork for Context-Conditioned LoRA Generation in Multimodal Jailbreak Defense](https://arxiv.org/abs/2612.14611) | export.arxiv.org |
+| 2026-12-10 05:00 | [Class-Aware Fuzzy Prototype-Based EEG Workload Classification with Cross-Subject and Cross-Session Generalization](https://arxiv.org/abs/2612.14632) | export.arxiv.org |
+| 2026-12-10 05:00 | [RoboEscape: A Physical Escape-Room Benchmark for Diagnosing Dual-System VLAs](https://arxiv.org/abs/2612.14646) | export.arxiv.org |
+| 2026-12-10 05:00 | [AI That Belongs to Us: Finding Common Ground in a Swiss Public Dialogue](https://arxiv.org/abs/2612.14658) | export.arxiv.org |
+| 2026-12-10 02:00 | [These organizations are applying AI to climate and nature solutions](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/) | blog.google |
+| 2026-12-09 23:29 | [ARLOG turns AutoStore ports into 24/7 automated picking stations](https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/) | www.therobotreport.com |
+| 2026-12-09 22:30 | [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) | blog.google |
+| 2026-12-09 19:41 | [Inside Neuralink’s brain-controlled robot arm](https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/) | www.therobotreport.com |
+| 2026-12-09 18:00 | [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt) | openai.com |
+| 2026-12-09 17:00 | [Google DeepMind and Cancer Research UK are launching a new fellowship for data science.](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/) | blog.google |
+| 2026-12-09 17:00 | [We’re co-designing an AI research assistant for policymakers.](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/) | blog.google |
+| 2026-12-09 16:00 | [How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra) | openai.com |
+| 2026-12-09 15:40 | [A surgeon’s take on J&J’s Monarch robot for kidney stones](https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/) | www.therobotreport.com |
+| 2026-12-09 09:00 | [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use) | openai.com |
+| 2026-12-09 00:01 | [Why biomechanical accuracy matters more than photorealism in humanoid training](https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/) | www.therobotreport.com |
+| 2026-12-08 18:44 | [Burro’s mobile robots finding new fields of work](https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/) | www.therobotreport.com |
+| 2026-12-08 18:00 | [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai) | openai.com |
+| 2026-12-08 17:00 | [Introducing Nano Banana 3 and a fresh new image experience in Gemini](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/) | blog.google |
+| 2026-12-08 17:00 | [Create and edit images in Search with Nano Banana 3, our best image model yet.](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/) | blog.google |
+| 2026-12-08 17:00 | [See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.](https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/) | blog.google |
+| 2026-12-08 13:00 | [Russia Wants to Protect Its Data Centers From Drone Attacks](https://spectrum.ieee.org/russian-data-centers-drone-attacks) | spectrum.ieee.org |
+| 2026-12-08 08:00 | [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex) | openai.com |
 
 
 ## ⭐ GitHub Trending（Daily，AI/机器人过滤）
@@ -78,7 +78,7 @@
 
 |---:|---|---|
 
-| 1 | [login?return_to=%2FBitterSecurity%2FDecepticon" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:997390194,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}](https://github.com/login?return_to=%2FBitterSecurity%2FDecepticon" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:997390194,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}) | Star
+| 1 | [login?return_to=%2Fforcedotcom%2Fsf-skills" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1091890109,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}](https://github.com/login?return_to=%2Fforcedotcom%2Fsf-skills" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1091890109,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}) | Star
 
 
   
@@ -89,13 +89,13 @@
 
 
       
-        BitterSecurity /
+        forcedotcom /
 
-      Decepticon  
+      sf-skills  
 
     
-      Autonomous Hacking Agent for Red Team |
-| 2 | [login?return_to=%2Fruvnet%2Fruflo" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:995029641,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}](https://github.com/login?return_to=%2Fruvnet%2Fruflo" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:995029641,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}) | Star
+      Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools. |
+| 2 | [login?return_to=%2FXiaomingX%2Fai-money-maker-handbook" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:887171538,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}](https://github.com/login?return_to=%2FXiaomingX%2Fai-money-maker-handbook" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:887171538,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}) | Star
 
 
   
@@ -106,13 +106,30 @@
 
 
       
-        ruvnet /
+        XiaomingX /
 
-      ruflo  
+      ai-money-maker-handbook  
 
     
-      🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated |
-| 3 | [sponsors/PurpleDoubleD](https://github.com/sponsors/PurpleDoubleD) | Sponsor
+      ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights. |
+| 3 | [login?return_to=%2FMiniMax-AI%2Fminimax-code" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1256070689,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}](https://github.com/login?return_to=%2FMiniMax-AI%2Fminimax-code" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1256070689,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}) | Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        MiniMax-AI /
+
+      minimax-code  
+
+    
+      MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints |
+| 4 | [sponsors/PurpleDoubleD](https://github.com/sponsors/PurpleDoubleD) | Sponsor
     
   
 
@@ -142,23 +159,6 @@
 
     
       The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. |
-| 4 | [login?return_to=%2FXiaomingX%2Fai-money-maker-handbook" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:887171538,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}](https://github.com/login?return_to=%2FXiaomingX%2Fai-money-maker-handbook" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:887171538,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}) | Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        XiaomingX /
-
-      ai-money-maker-handbook  
-
-    
-      ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights. |
 
 
 ## ⭐ GitHub Trending（Weekly，AI/机器人过滤）
@@ -244,7 +244,7 @@
 
     
       Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. |
-| 4 | [login?return_to=%2Fmvanhorn%2Flast30days-skill" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1140843380,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=weekly&quot;,&quot;user_id&quot;:null}}](https://github.com/login?return_to=%2Fmvanhorn%2Flast30days-skill" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1140843380,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=weekly&quot;,&quot;user_id&quot;:null}}) | Star
+| 4 | [login?return_to=%2FBitterSecurity%2FDecepticon" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:997390194,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=weekly&quot;,&quot;user_id&quot;:null}}](https://github.com/login?return_to=%2FBitterSecurity%2FDecepticon" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:997390194,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=weekly&quot;,&quot;user_id&quot;:null}}) | Star
 
 
   
@@ -255,42 +255,12 @@
 
 
       
-        mvanhorn /
+        BitterSecurity /
 
-      last30days-skill  
-
-    
-      The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources. |
-| 5 | [sponsors/Asymptote-Labs](https://github.com/sponsors/Asymptote-Labs) | Sponsor
-    
-  
-
-
-
-      
-            
-    
+      Decepticon  
 
     
-
-        
-          Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        Asymptote-Labs /
-
-      agent-beacon  
-
-    
-      The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu |
+      Autonomous Hacking Agent for Red Team |
 
 
 _自动生成 · 配置与脚本见 `ai_robotics_daily.py`。_
