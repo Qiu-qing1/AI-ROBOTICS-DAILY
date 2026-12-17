@@ -1,4 +1,4 @@
-# AI & 机器人 技术热点日报（2026-12-16 12:42 UTC）
+# AI & 机器人 技术热点日报（2026-12-17 07:33 UTC）
 
 
 > 来源包含：arXiv（cs.AI/cs.RO）、OpenAI/DeepMind/Google/Meta/NVIDIA、IEEE Spectrum Robotics、The Robot Report 等官方/媒体 RSS，以及按关键词/Topic 过滤的 GitHub Trending。
@@ -10,66 +10,66 @@
 
 |---|---|---|
 
-| 2026-12-16 05:00 | [An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966) | export.arxiv.org |
-| 2026-12-16 05:00 | [SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969) | export.arxiv.org |
-| 2026-12-16 05:00 | [Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act](https://arxiv.org/abs/2612.22981) | export.arxiv.org |
-| 2026-12-16 05:00 | [Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging](https://arxiv.org/abs/2612.22994) | export.arxiv.org |
-| 2026-12-16 05:00 | [Chain-of-Thought Reliance does not Guarantee Monitorability](https://arxiv.org/abs/2612.22997) | export.arxiv.org |
-| 2026-12-16 05:00 | [Contractible Industrial AI: Evidence and Conditional Adoption](https://arxiv.org/abs/2612.23011) | export.arxiv.org |
-| 2026-12-16 05:00 | [OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems](https://arxiv.org/abs/2612.23020) | export.arxiv.org |
-| 2026-12-16 05:00 | [Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning](https://arxiv.org/abs/2612.23041) | export.arxiv.org |
-| 2026-12-16 05:00 | [Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller](https://arxiv.org/abs/2612.23085) | export.arxiv.org |
-| 2026-12-16 05:00 | [Subliminal Priming: Models Trained on Mixture Preference Data are More Susceptible to Subliminal Transfer](https://arxiv.org/abs/2612.23123) | export.arxiv.org |
-| 2026-12-16 05:00 | [Global Fidelity Hides Queue Churn: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review](https://arxiv.org/abs/2612.23208) | export.arxiv.org |
-| 2026-12-16 05:00 | [Tractable Fragments of Topological Temporal Sequences of Constant-Size Moving Regions](https://arxiv.org/abs/2612.23274) | export.arxiv.org |
-| 2026-12-16 05:00 | [Tractability of Multi-Scale Mereological Relations](https://arxiv.org/abs/2612.23278) | export.arxiv.org |
-| 2026-12-16 05:00 | [Forecasting AI Adoption Across U.S. States](https://arxiv.org/abs/2612.23309) | export.arxiv.org |
-| 2026-12-16 05:00 | [Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](https://arxiv.org/abs/2612.23324) | export.arxiv.org |
-| 2026-12-16 05:00 | [Seeing Between the Lines: Measuring Visual Similarity from Text Alone](https://arxiv.org/abs/2612.23330) | export.arxiv.org |
-| 2026-12-16 05:00 | [Where Coders Disagree: Locating the Active--Constructive Boundary in the Requested Cognitive Demand of AI Writing Feedback](https://arxiv.org/abs/2612.23360) | export.arxiv.org |
-| 2026-12-16 05:00 | [Non-Deterministic Planning with Axioms](https://arxiv.org/abs/2612.23362) | export.arxiv.org |
-| 2026-12-16 05:00 | [Understanding LLM Failures in Cyberbullying Detection and Participant-Role Classification](https://arxiv.org/abs/2612.23378) | export.arxiv.org |
-| 2026-12-16 05:00 | [From expert elicitation to computable scientific context for connected laboratories](https://arxiv.org/abs/2612.23398) | export.arxiv.org |
-| 2026-12-16 05:00 | [NeMo Safe Synthesizer: Multimodal Synthetic Time Series Generation for Sensitive Data](https://arxiv.org/abs/2612.23422) | export.arxiv.org |
-| 2026-12-16 05:00 | [Agentic AI for Real-World Evidence-Driven Eligibility Optimization in Clinical Trials](https://arxiv.org/abs/2612.23428) | export.arxiv.org |
-| 2026-12-16 05:00 | [Semi-Privileged Critics for Real-World RL](https://arxiv.org/abs/2612.23433) | export.arxiv.org |
-| 2026-12-16 05:00 | [MANTA: Medical Answers, Natively from Text And images](https://arxiv.org/abs/2612.23439) | export.arxiv.org |
-| 2026-12-16 05:00 | [FalseLead: Auditing Research Records for Reliable AI Self-Improvement](https://arxiv.org/abs/2612.23467) | export.arxiv.org |
-| 2026-12-16 05:00 | [QIFSXAI-CGM: Reliability-Aware Quantum-Inspired Feature Selection for Glucose Estimation and Glycemic State Classification from Multimodal Wearable Signals](https://arxiv.org/abs/2612.23494) | export.arxiv.org |
-| 2026-12-16 05:00 | [Using Metareasoning for Strategy Guidance during Troubleshooting](https://arxiv.org/abs/2612.23505) | export.arxiv.org |
-| 2026-12-16 05:00 | [Automated Auditing: Expanding Independent Oversight of Frontier AI Companies](https://arxiv.org/abs/2612.23541) | export.arxiv.org |
-| 2026-12-16 05:00 | [NLS: Native Local Search for Asymmetric Routing via Learned Guidance](https://arxiv.org/abs/2612.23542) | export.arxiv.org |
-| 2026-12-16 05:00 | [How Far Can Associative Learning Take a Pretrained Language Model?](https://arxiv.org/abs/2612.23547) | export.arxiv.org |
-| 2026-12-16 05:00 | [Ambiguity-Aware AI Auditing: A Risk-Based Governance Framework for Psychiatric Decision Support](https://arxiv.org/abs/2612.23553) | export.arxiv.org |
-| 2026-12-16 05:00 | [Training PINNs to Model the Neutron Flux during a Reactor Transient over a 1-d Slab](https://arxiv.org/abs/2612.23560) | export.arxiv.org |
-| 2026-12-16 05:00 | [TradingTeam: Programmatic Multi-Agent Orchestration for Financial Decision Making](https://arxiv.org/abs/2612.23566) | export.arxiv.org |
-| 2026-12-16 05:00 | [UniMS: Unified Bidirectional Modeling of Molecules and Mass Spectra](https://arxiv.org/abs/2612.23572) | export.arxiv.org |
-| 2026-12-16 05:00 | [AI as Additional Intelligence: A Measurable Standard for Human Augmentation](https://arxiv.org/abs/2612.23579) | export.arxiv.org |
-| 2026-12-16 05:00 | [On-premises machine translation of Japanese medical lecture slides into English: a blinded comparison with cloud-based services and human translation](https://arxiv.org/abs/2612.23587) | export.arxiv.org |
-| 2026-12-16 05:00 | [VeriMA: Memory-Enhanced LLM Agents for Verilog Code Generation](https://arxiv.org/abs/2612.23601) | export.arxiv.org |
-| 2026-12-16 05:00 | [RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement](https://arxiv.org/abs/2612.23623) | export.arxiv.org |
-| 2026-12-16 05:00 | [Finding scientific opportunities for artificial intelligence](https://arxiv.org/abs/2612.23625) | export.arxiv.org |
-| 2026-12-16 05:00 | [SkillSkepticBench: Auditing Skill Applicability and Precondition Gating via Counterfactual Pairs](https://arxiv.org/abs/2612.23635) | export.arxiv.org |
+| 2026-12-17 05:00 | [RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152) | export.arxiv.org |
+| 2026-12-17 05:00 | [Calibrating Agentic LLMs for Clinical Prediction](https://arxiv.org/abs/2612.25160) | export.arxiv.org |
+| 2026-12-17 05:00 | [Does Performance on Educational Tasks Depend on LLMs' Math Ability?](https://arxiv.org/abs/2612.25177) | export.arxiv.org |
+| 2026-12-17 05:00 | [A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction](https://arxiv.org/abs/2612.25198) | export.arxiv.org |
+| 2026-12-17 05:00 | [AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics](https://arxiv.org/abs/2612.25217) | export.arxiv.org |
+| 2026-12-17 05:00 | [Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization](https://arxiv.org/abs/2612.25247) | export.arxiv.org |
+| 2026-12-17 05:00 | [RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams](https://arxiv.org/abs/2612.25282) | export.arxiv.org |
+| 2026-12-17 05:00 | [Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills](https://arxiv.org/abs/2612.25352) | export.arxiv.org |
+| 2026-12-17 05:00 | [Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views](https://arxiv.org/abs/2612.25357) | export.arxiv.org |
+| 2026-12-17 05:00 | [Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations](https://arxiv.org/abs/2612.25373) | export.arxiv.org |
+| 2026-12-17 05:00 | [Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research](https://arxiv.org/abs/2612.25399) | export.arxiv.org |
+| 2026-12-17 05:00 | [CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory](https://arxiv.org/abs/2612.25402) | export.arxiv.org |
+| 2026-12-17 05:00 | [Towards Pretraining and Scaling Pure Boolean Language Models](https://arxiv.org/abs/2612.25444) | export.arxiv.org |
+| 2026-12-17 05:00 | [Learning Latent Specifications from Structural Peers](https://arxiv.org/abs/2612.25449) | export.arxiv.org |
+| 2026-12-17 05:00 | [When Do Attribution Graphs Recover Model Interactions? A Held-Out Audit for Feature Modules](https://arxiv.org/abs/2612.25463) | export.arxiv.org |
+| 2026-12-17 05:00 | [Can LLMs Plan Without PDDL Post-Training?](https://arxiv.org/abs/2612.25471) | export.arxiv.org |
+| 2026-12-17 05:00 | [Model Specializer: An Agentic System to Democratize LLM Fine-Tuning](https://arxiv.org/abs/2612.25603) | export.arxiv.org |
+| 2026-12-17 05:00 | [Aligning scientific language-model agents at methodological decision points](https://arxiv.org/abs/2612.25625) | export.arxiv.org |
+| 2026-12-17 05:00 | [FEAL: The First Exam for Agentic Laboratories](https://arxiv.org/abs/2612.25628) | export.arxiv.org |
+| 2026-12-17 05:00 | [AgenticGlobalizer: LLM-Assisted Recovery of Global Constraints from MIP Models](https://arxiv.org/abs/2612.25630) | export.arxiv.org |
+| 2026-12-17 05:00 | [Apriel Agent Preview: Efficient Post-Training for Enterprise Agents](https://arxiv.org/abs/2612.25636) | export.arxiv.org |
+| 2026-12-17 05:00 | [FormalTraffic: Formalizing the Fundamentals of Traffic Flow Theory](https://arxiv.org/abs/2612.25641) | export.arxiv.org |
+| 2026-12-17 05:00 | [NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses](https://arxiv.org/abs/2612.25663) | export.arxiv.org |
+| 2026-12-17 05:00 | [An evidence-traceable knowledge graph of dengue research cases](https://arxiv.org/abs/2612.25748) | export.arxiv.org |
+| 2026-12-17 05:00 | [What Is in a Likelihood? Format, Confidence and Knowledge in Models of Human Behaviour](https://arxiv.org/abs/2612.25787) | export.arxiv.org |
+| 2026-12-17 05:00 | [CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers](https://arxiv.org/abs/2612.25814) | export.arxiv.org |
+| 2026-12-17 05:00 | [Recovering Tool Caches from Mutable Contexts via Projection Steering](https://arxiv.org/abs/2612.25827) | export.arxiv.org |
+| 2026-12-17 05:00 | [Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents](https://arxiv.org/abs/2612.25837) | export.arxiv.org |
+| 2026-12-17 05:00 | [Autonomy Levels of AI in Business Operations](https://arxiv.org/abs/2612.25861) | export.arxiv.org |
+| 2026-12-17 05:00 | [C-Bench: State-Conditional Rubric Compliance for Agent Trajectory Auditing](https://arxiv.org/abs/2612.25888) | export.arxiv.org |
+| 2026-12-17 05:00 | [Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring](https://arxiv.org/abs/2612.25928) | export.arxiv.org |
+| 2026-12-17 05:00 | [The Resource That Is Not on the List: Human Attention in an Operating System Layer for Agentic AI](https://arxiv.org/abs/2612.26007) | export.arxiv.org |
+| 2026-12-17 05:00 | [LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation](https://arxiv.org/abs/2612.26010) | export.arxiv.org |
+| 2026-12-17 05:00 | [ModCue: Model-Based Failure Attribution for LLM-Based Multi-Agent Systems](https://arxiv.org/abs/2612.26013) | export.arxiv.org |
+| 2026-12-17 05:00 | [Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions](https://arxiv.org/abs/2612.26017) | export.arxiv.org |
+| 2026-12-17 05:00 | [BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents](https://arxiv.org/abs/2612.26032) | export.arxiv.org |
+| 2026-12-17 05:00 | [ExtremeOceanBench: Benchmarking Global Ocean Forecasting Models Under Extreme Events](https://arxiv.org/abs/2612.26048) | export.arxiv.org |
+| 2026-12-17 05:00 | [Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?](https://arxiv.org/abs/2612.26079) | export.arxiv.org |
+| 2026-12-17 05:00 | [When a Wrong Draft Lingers: Markov-Consistent Policy Optimization for Math Reasoning](https://arxiv.org/abs/2612.26098) | export.arxiv.org |
+| 2026-12-17 05:00 | [PhiMixer: Forecast-Origin Phase Conditioning for Long-Term Time-Series Forecasting](https://arxiv.org/abs/2612.26191) | export.arxiv.org |
+| 2026-12-16 23:35 | [Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue](https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/) | www.therobotreport.com |
+| 2026-12-16 20:37 | [The best of times, the worst of times: robotics investing in 2026](https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/) | www.therobotreport.com |
+| 2026-12-16 16:00 | [Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) | blog.google |
+| 2026-12-16 15:00 | [Ping-Pong Robot Is a Breakthrough for Humanoids](https://spectrum.ieee.org/ping-pong-humanoid-robot) | spectrum.ieee.org |
 | 2026-12-16 00:00 | [How Deutsche Telekom turns conversation into connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw) | openai.com |
+| 2026-12-16 00:00 | [How Brex is testing Daybreak to speed up security reviews](https://openai.com/business/customer-stories/brex-daybreak-security-reviews) | openai.com |
+| 2026-12-15 21:08 | [Human delivery drivers are showing Spot the way](https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/) | www.therobotreport.com |
 | 2026-12-15 18:00 | [Lyria 4: Evolving music generation into co-production](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/) | blog.google |
 | 2026-12-15 18:00 | [Introducing Lyria 4 in Google Flow Music](https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/) | blog.google |
 | 2026-12-15 18:00 | [A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/) | blog.google |
 | 2026-12-15 18:00 | [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming) | openai.com |
 | 2026-12-15 18:00 | [The judgement bubble](https://openai.com/index/the-judgement-bubble) | openai.com |
+| 2026-12-15 17:51 | [ABB wants AI developers to put its robots to work](https://www.therobotreport.com/abb-wants-ai-developers-to-put-its-robots-to-work/) | www.therobotreport.com |
 | 2026-12-15 17:30 | [How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/) | blog.google |
 | 2026-12-15 15:00 | [How scientists really use AI, according to new data](https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/) | blog.google |
 | 2026-12-15 14:00 | [3 things we learned from 60 million AI interactions](https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/) | blog.google |
+| 2026-12-15 14:00 | [From trailer to pallet, Pixmo robots pull double duty at Saddle Creek](https://www.therobotreport.com/from-trailer-to-pallet-pixmo-robots-pull-double-duty-at-saddle-creek/) | www.therobotreport.com |
 | 2026-12-15 09:00 | [How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors](https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots) | spectrum.ieee.org |
 | 2026-12-15 08:00 | [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex) | openai.com |
 | 2026-12-15 06:00 | [AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027) | openai.com |
-| 2026-12-14 20:00 | [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026) | openai.com |
-| 2026-12-14 18:00 | [Meet Skydive](https://openai.com/index/meet-skydive) | openai.com |
-| 2026-12-14 18:00 | [Is insurance the answer?](https://openai.com/index/is-insurance-the-answer) | openai.com |
-| 2026-12-14 12:00 | [Preserving human understanding in the age of superintelligence](https://openai.com/index/preserving-human-understanding) | openai.com |
-| 2026-12-14 00:00 | [How teams across MIXI build software with Codex](https://openai.com/business/customer-stories/mixi-codex) | openai.com |
-| 2026-12-14 00:00 | [At CodeRabbit, a designer turns ideas into software with Codex](https://openai.com/business/customer-stories/coderabbit-design-production-codex) | openai.com |
-| 2026-12-14 00:00 | [Ollive AI keeps agents in check with the Decisions API and Codex](https://openai.com/business/customer-stories/ollive-ai-decisions-api) | openai.com |
-| 2026-12-11 19:00 | [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) | openai.com |
 
 
 ## ⭐ GitHub Trending（Daily，AI/机器人过滤）
