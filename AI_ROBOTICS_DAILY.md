@@ -1,4 +1,4 @@
-# AI & 机器人 技术热点日报（2026-12-20 06:51 UTC）
+# AI & 机器人 技术热点日报（2026-12-21 07:37 UTC）
 
 
 > 来源包含：arXiv（cs.AI/cs.RO）、OpenAI/DeepMind/Google/Meta/NVIDIA、IEEE Spectrum Robotics、The Robot Report 等官方/媒体 RSS，以及按关键词/Topic 过滤的 GitHub Trending。
@@ -78,37 +78,7 @@
 
 |---:|---|---|
 
-| 1 | [sponsors/sickn33](https://github.com/sponsors/sickn33) | Sponsor
-    
-  
-
-
-
-      
-            
-    
-
-    
-
-        
-          Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        sickn33 /
-
-      agentic-awesome-skills  
-
-    
-      3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. |
-| 2 | [sponsors/HiveForensics-AI](https://github.com/sponsors/HiveForensics-AI) | Sponsor
+| 1 | [sponsors/HiveForensics-AI](https://github.com/sponsors/HiveForensics-AI) | Sponsor
     
   
 
@@ -138,7 +108,20 @@
 
     
       The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required. |
-| 3 | [login?return_to=%2Fcommaai%2Fopenpilot" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:74627617,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}](https://github.com/login?return_to=%2Fcommaai%2Fopenpilot" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:74627617,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}) | Star
+| 2 | [sponsors/sickn33](https://github.com/sponsors/sickn33) | Sponsor
+    
+  
+
+
+
+      
+            
+    
+
+    
+
+        
+          Star
 
 
   
@@ -149,13 +132,13 @@
 
 
       
-        commaai /
+        sickn33 /
 
-      openpilot  
+      agentic-awesome-skills  
 
     
-      openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars. |
-| 4 | [sponsors/fastrepl](https://github.com/sponsors/fastrepl) | Sponsor
+      3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. |
+| 3 | [sponsors/fastrepl](https://github.com/sponsors/fastrepl) | Sponsor
     
   
 
@@ -185,40 +168,6 @@
 
     
       Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola. |
-| 5 | [login?return_to=%2FNVIDIA%2Fphysicsnemo" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:593782352,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}](https://github.com/login?return_to=%2FNVIDIA%2Fphysicsnemo" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:593782352,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}) | Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        NVIDIA /
-
-      physicsnemo  
-
-    
-      PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models |
-| 6 | [login?return_to=%2F0x4m4%2Fhexstrike-ai" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1017550802,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}](https://github.com/login?return_to=%2F0x4m4%2Fhexstrike-ai" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1017550802,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}) | Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        0x4m4 /
-
-      hexstrike-ai  
-
-    
-      HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities. |
 
 
 ## ⭐ GitHub Trending（Weekly，AI/机器人过滤）
@@ -278,36 +227,6 @@
 
     
       Kronos: A Foundation Model for the Language of Financial Markets |
-| 4 | [sponsors/DietrichGebert](https://github.com/sponsors/DietrichGebert) | Sponsor
-    
-  
-
-
-
-      
-            
-    
-
-    
-
-        
-          Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        DietrichGebert /
-
-      ponytail  
-
-    
-      Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
 
 
 _自动生成 · 配置与脚本见 `ai_robotics_daily.py`。_
