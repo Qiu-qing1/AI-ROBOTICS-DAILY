@@ -1,4 +1,4 @@
-# AI & 机器人 技术热点日报（2026-12-26 07:36 UTC）
+# AI & 机器人 技术热点日报（2026-12-27 07:34 UTC）
 
 
 > 来源包含：arXiv（cs.AI/cs.RO）、OpenAI/DeepMind/Google/Meta/NVIDIA、IEEE Spectrum Robotics、The Robot Report 等官方/媒体 RSS，以及按关键词/Topic 过滤的 GitHub Trending。
@@ -10,46 +10,6 @@
 
 |---|---|---|
 
-| 2026-12-26 05:00 | [What Language Model Agents Can Infer from the Weights of DNA and Protein Models](https://arxiv.org/abs/2612.39780) | export.arxiv.org |
-| 2026-12-26 05:00 | [Safe Automated Research](https://arxiv.org/abs/2612.39815) | export.arxiv.org |
-| 2026-12-26 05:00 | [Design and Analysis of Nano Medical Foundation Models](https://arxiv.org/abs/2612.39824) | export.arxiv.org |
-| 2026-12-26 05:00 | [Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels](https://arxiv.org/abs/2612.39826) | export.arxiv.org |
-| 2026-12-26 05:00 | [Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves](https://arxiv.org/abs/2612.39836) | export.arxiv.org |
-| 2026-12-26 05:00 | [MateriAl: A virtual characterization engineer for short fiber-reinforced composites](https://arxiv.org/abs/2612.39837) | export.arxiv.org |
-| 2026-12-26 05:00 | [BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856) | export.arxiv.org |
-| 2026-12-26 05:00 | [GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation](https://arxiv.org/abs/2612.39857) | export.arxiv.org |
-| 2026-12-26 05:00 | [GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning](https://arxiv.org/abs/2612.39907) | export.arxiv.org |
-| 2026-12-26 05:00 | [A Policy-Driven Automated Red-Teaming Framework for Large Language Models](https://arxiv.org/abs/2612.39937) | export.arxiv.org |
-| 2026-12-26 05:00 | [OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds](https://arxiv.org/abs/2612.39938) | export.arxiv.org |
-| 2026-12-26 05:00 | [Inference-Time Attention Manipulation](https://arxiv.org/abs/2612.39943) | export.arxiv.org |
-| 2026-12-26 05:00 | [Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms](https://arxiv.org/abs/2612.40053) | export.arxiv.org |
-| 2026-12-26 05:00 | [Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait](https://arxiv.org/abs/2612.40074) | export.arxiv.org |
-| 2026-12-26 05:00 | [QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime](https://arxiv.org/abs/2612.40075) | export.arxiv.org |
-| 2026-12-26 05:00 | [Guiding the Blind: Planning with Non-deterministic Actions without State Observability](https://arxiv.org/abs/2612.40123) | export.arxiv.org |
-| 2026-12-26 05:00 | [Agentic AI in Project Management](https://arxiv.org/abs/2612.40131) | export.arxiv.org |
-| 2026-12-26 05:00 | [Chain-of-Thought Helps Multimodal LLMs See Through Degraded Images](https://arxiv.org/abs/2612.40152) | export.arxiv.org |
-| 2026-12-26 05:00 | [Recorded scores allow activation-based safety monitors to be maintained across language model updates](https://arxiv.org/abs/2612.40172) | export.arxiv.org |
-| 2026-12-26 05:00 | [Exact Information States for Bounded-Budget Multi-Agent Recovery and Fault-Support Attribution](https://arxiv.org/abs/2612.40230) | export.arxiv.org |
-| 2026-12-26 05:00 | [AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents](https://arxiv.org/abs/2612.40235) | export.arxiv.org |
-| 2026-12-26 05:00 | [InteractionGym: Closed-Loop Simulation for Real-Time Omni Agents](https://arxiv.org/abs/2612.40251) | export.arxiv.org |
-| 2026-12-26 05:00 | [Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding](https://arxiv.org/abs/2612.40254) | export.arxiv.org |
-| 2026-12-26 05:00 | [From Netlist to Schematic: A CDK with AI Reasoning and AI-Native Tools](https://arxiv.org/abs/2612.40264) | export.arxiv.org |
-| 2026-12-26 05:00 | [TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments](https://arxiv.org/abs/2612.40269) | export.arxiv.org |
-| 2026-12-26 05:00 | [Improving Attacks on Agents with Adversarial Decision Support](https://arxiv.org/abs/2612.40277) | export.arxiv.org |
-| 2026-12-26 05:00 | [SQCAD: Lifecycle-Aware Authorization for Scope-Qualified Persistent Memory in Long-Term Agents](https://arxiv.org/abs/2612.40302) | export.arxiv.org |
-| 2026-12-26 05:00 | [Continuous Compliance and Automated Assurance for Agentic AI Systems](https://arxiv.org/abs/2612.40308) | export.arxiv.org |
-| 2026-12-26 05:00 | [The additive illusion of artificial intelligence in scientific discovery](https://arxiv.org/abs/2612.40334) | export.arxiv.org |
-| 2026-12-26 05:00 | [Feedback in International AI Research: Blow-up, Coexistence and Exclusion in Two Models of AI Capacity](https://arxiv.org/abs/2612.40335) | export.arxiv.org |
-| 2026-12-26 05:00 | [A Multi-Agent Method for Detecting and Verifying Technical Flaws and Departures from Codal Intent in Building Codes](https://arxiv.org/abs/2612.40338) | export.arxiv.org |
-| 2026-12-26 05:00 | [Recursive Self-Improvement of Agentic Systems for Spacecraft Rendezvous Trajectory Design](https://arxiv.org/abs/2612.40340) | export.arxiv.org |
-| 2026-12-26 05:00 | [Semantically aligned fault diagnosis from PFMEA to sensor observations](https://arxiv.org/abs/2612.40341) | export.arxiv.org |
-| 2026-12-26 05:00 | [MOSAIC: Multi-task Orchestration via Sparse Atomic Interpolated Control](https://arxiv.org/abs/2612.40343) | export.arxiv.org |
-| 2026-12-26 05:00 | [Fast Touch Processing via Tactile Token Pruning](https://arxiv.org/abs/2612.40345) | export.arxiv.org |
-| 2026-12-26 05:00 | [Risk Bounds for Physical AI: Decision Ambiguity and Model Incompleteness](https://arxiv.org/abs/2612.40347) | export.arxiv.org |
-| 2026-12-26 05:00 | [Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent](https://arxiv.org/abs/2612.40356) | export.arxiv.org |
-| 2026-12-26 05:00 | [Deriving Actionable Insights from Hybrid Enterprise Data: An LLM-Augmented Analytics Framework at Production Scale](https://arxiv.org/abs/2612.40372) | export.arxiv.org |
-| 2026-12-26 05:00 | [Do What You Say: Towards Verifiable Reasoning for Scientific Editing](https://arxiv.org/abs/2612.40379) | export.arxiv.org |
-| 2026-12-26 05:00 | [From Model Performance to Clinical Value in Medical Artificial Intelligence](https://arxiv.org/abs/2612.40391) | export.arxiv.org |
 | 2026-12-25 17:00 | [Video Friday: Happy Robot Holidays 2026!](https://spectrum.ieee.org/video-friday-christmas-robot-2026) | spectrum.ieee.org |
 | 2026-12-24 14:00 | [Humanoid Robots Take a Step Back From Legs](https://spectrum.ieee.org/wheeled-humanoid-robot) | spectrum.ieee.org |
 | 2026-12-23 15:00 | [The Top 5 Robotics Stories of 2026](https://spectrum.ieee.org/top-robots-stories-2026) | spectrum.ieee.org |
@@ -70,6 +30,46 @@
 | 2026-12-18 16:00 | [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) | blog.google |
 | 2026-12-18 11:30 | [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) | openai.com |
 | 2026-12-18 08:00 | [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui) | openai.com |
+| 2026-12-18 08:00 | [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2) | openai.com |
+| 2026-12-18 00:00 | [Qodo reviews code 1.5x as fast with 50% fewer tokens](https://openai.com/business/customer-stories/qodo) | openai.com |
+| 2026-12-18 00:00 | [Market beyond your means](https://openai.com/index/market-beyond-your-means) | openai.com |
+| 2026-12-18 00:00 | [How a small wealth firm puts ChatGPT, Codex, and dots to work](https://openai.com/business/customer-stories/abundance-wealth-counselors) | openai.com |
+| 2026-12-18 00:00 | [From better models to faster inference with Etched](https://openai.com/index/faster-inference-with-etched) | openai.com |
+| 2026-12-17 17:00 | [A new fund to help scientists validate AI-generated ideas](https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/) | blog.google |
+| 2026-12-17 17:00 | [Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/) | blog.google |
+| 2026-12-17 17:00 | [Try the new Google Finance app on iOS for real-time market data and instant insights.](https://blog.google/products-and-platforms/products/search/google-finance-ios-app/) | blog.google |
+| 2026-12-17 17:00 | [Global post-election report](https://openai.com/index/global-post-election-report) | openai.com |
+| 2026-12-17 14:00 | [What artists taught us about creative tools in 2026](https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/) | blog.google |
+| 2026-12-17 00:00 | [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted) | openai.com |
+| 2026-12-16 16:00 | [Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) | blog.google |
+| 2026-12-16 15:00 | [Ping-Pong Robot Is a Breakthrough for Humanoids](https://spectrum.ieee.org/ping-pong-humanoid-robot) | spectrum.ieee.org |
+| 2026-12-16 00:00 | [How Deutsche Telekom turns conversation into connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw) | openai.com |
+| 2026-12-16 00:00 | [How Brex is testing Daybreak to speed up security reviews](https://openai.com/business/customer-stories/brex-daybreak-security-reviews) | openai.com |
+| 2026-12-15 18:00 | [Lyria 4: Evolving music generation into co-production](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/) | blog.google |
+| 2026-12-15 18:00 | [Introducing Lyria 4 in Google Flow Music](https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/) | blog.google |
+| 2026-12-15 18:00 | [A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/) | blog.google |
+| 2026-12-15 18:00 | [The judgement bubble](https://openai.com/index/the-judgement-bubble) | openai.com |
+| 2026-12-15 18:00 | [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming) | openai.com |
+| 2026-12-15 17:30 | [How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/) | blog.google |
+| 2026-12-15 15:00 | [How scientists really use AI, according to new data](https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/) | blog.google |
+| 2026-12-15 14:00 | [3 things we learned from 60 million AI interactions](https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/) | blog.google |
+| 2026-12-15 09:00 | [How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors](https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots) | spectrum.ieee.org |
+| 2026-12-15 08:00 | [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex) | openai.com |
+| 2026-12-15 06:00 | [AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027) | openai.com |
+| 2026-12-14 20:00 | [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026) | openai.com |
+| 2026-12-14 18:00 | [Meet Skydive](https://openai.com/index/meet-skydive) | openai.com |
+| 2026-12-14 18:00 | [Is insurance the answer?](https://openai.com/index/is-insurance-the-answer) | openai.com |
+| 2026-12-14 12:00 | [Preserving human understanding in the age of superintelligence](https://openai.com/index/preserving-human-understanding) | openai.com |
+| 2026-12-14 00:00 | [At CodeRabbit, a designer turns ideas into software with Codex](https://openai.com/business/customer-stories/coderabbit-design-production-codex) | openai.com |
+| 2026-12-14 00:00 | [Ollive AI keeps agents in check with the Decisions API and Codex](https://openai.com/business/customer-stories/ollive-ai-decisions-api) | openai.com |
+| 2026-12-14 00:00 | [How teams across MIXI build software with Codex](https://openai.com/business/customer-stories/mixi-codex) | openai.com |
+| 2026-12-11 19:00 | [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) | openai.com |
+| 2026-12-11 17:30 | [Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun](https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo) | spectrum.ieee.org |
+| 2026-12-11 00:00 | [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security) | openai.com |
+| 2026-12-10 17:00 | [New updates to SynthID Detector](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/) | blog.google |
+| 2026-12-10 17:00 | [Playground is expanding to more countries and languages around the world.](https://blog.google/innovation-and-ai/technology/ai/playground-expansion/) | blog.google |
+| 2026-12-10 17:00 | [Search Live adds new visual responses for your voice conversations.](https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/) | blog.google |
+| 2026-12-10 16:00 | [Our work with the Farm Bureau to support U.S. farmers](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/) | blog.google |
 
 
 ## ⭐ GitHub Trending（Daily，AI/机器人过滤）
@@ -78,7 +78,7 @@
 
 |---:|---|---|
 
-| 1 | [login?return_to=%2Falibaba%2Fopen-code-review" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1241960226,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}](https://github.com/login?return_to=%2Falibaba%2Fopen-code-review" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1241960226,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}) | Star
+| 1 | [login?return_to=%2FThysrael%2FHorizon" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1162410458,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}](https://github.com/login?return_to=%2FThysrael%2FHorizon" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1162410458,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}) | Star
 
 
   
@@ -89,30 +89,13 @@
 
 
       
-        alibaba /
+        Thysrael /
 
-      open-code-review  
-
-    
-      Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible. |
-| 2 | [login?return_to=%2Fmlflow%2Fmlflow" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:136202695,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}](https://github.com/login?return_to=%2Fmlflow%2Fmlflow" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:136202695,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}) | Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        mlflow /
-
-      mlflow  
+      Horizon  
 
     
-      The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. |
-| 3 | [login?return_to=%2Fnextlevelbuilder%2Fui-ux-pro-max-skill" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1106996539,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}](https://github.com/login?return_to=%2Fnextlevelbuilder%2Fui-ux-pro-max-skill" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1106996539,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}) | Star
+      📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. / 用 AI 构建你专属的新闻雷达 |
+| 2 | [login?return_to=%2Fnextlevelbuilder%2Fui-ux-pro-max-skill" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1106996539,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}](https://github.com/login?return_to=%2Fnextlevelbuilder%2Fui-ux-pro-max-skill" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1106996539,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}) | Star
 
 
   
@@ -129,20 +112,7 @@
 
     
       An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. |
-| 4 | [sponsors/pydantic](https://github.com/sponsors/pydantic) | Sponsor
-    
-  
-
-
-
-      
-            
-    
-
-    
-
-        
-          Star
+| 3 | [login?return_to=%2Falibaba%2Fopen-code-review" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1241960226,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}](https://github.com/login?return_to=%2Falibaba%2Fopen-code-review" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1241960226,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}) | Star
 
 
   
@@ -153,26 +123,13 @@
 
 
       
-        pydantic /
+        alibaba /
 
-      monty  
-
-    
-      A secure Python sandbox, written in Rust, for code written by AI. |
-| 5 | [sponsors/BerriAI](https://github.com/sponsors/BerriAI) | Sponsor
-    
-  
-
-
-
-      
-            
-    
+      open-code-review  
 
     
-
-        
-          Star
+      Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible. |
+| 4 | [login?return_to=%2Ffuture-agi%2Ffuture-agi" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1219087723,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}](https://github.com/login?return_to=%2Ffuture-agi%2Ffuture-agi" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1219087723,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}) | Star
 
 
   
@@ -183,12 +140,29 @@
 
 
       
-        BerriAI /
+        future-agi /
 
-      litellm  
+      future-agi  
 
     
-      The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM] |
+      Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0. |
+| 5 | [login?return_to=%2Fopendatalab%2FMinerU" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:765083837,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}](https://github.com/login?return_to=%2Fopendatalab%2FMinerU" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:765083837,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}) | Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        opendatalab /
+
+      MinerU  
+
+    
+      Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. |
 
 
 ## ⭐ GitHub Trending（Weekly，AI/机器人过滤）
@@ -290,8 +264,8 @@
       agentic-awesome-skills  
 
     
-      3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. |
-| 5 | [login?return_to=%2F0x4m4%2Fhexstrike-ai" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1017550802,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=weekly&quot;,&quot;user_id&quot;:null}}](https://github.com/login?return_to=%2F0x4m4%2Fhexstrike-ai" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1017550802,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=weekly&quot;,&quot;user_id&quot;:null}}) | Star
+      3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. |
+| 5 | [login?return_to=%2FThysrael%2FHorizon" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1162410458,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=weekly&quot;,&quot;user_id&quot;:null}}](https://github.com/login?return_to=%2FThysrael%2FHorizon" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1162410458,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=weekly&quot;,&quot;user_id&quot;:null}}) | Star
 
 
   
@@ -302,12 +276,29 @@
 
 
       
-        0x4m4 /
+        Thysrael /
 
-      hexstrike-ai  
+      Horizon  
 
     
-      HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities. |
+      📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. / 用 AI 构建你专属的新闻雷达 |
+| 6 | [login?return_to=%2Fmlflow%2Fmlflow" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:136202695,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=weekly&quot;,&quot;user_id&quot;:null}}](https://github.com/login?return_to=%2Fmlflow%2Fmlflow" rel="nofollow" data-hydro-click="{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:136202695,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=weekly&quot;,&quot;user_id&quot;:null}}) | Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        mlflow /
+
+      mlflow  
+
+    
+      The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. |
 
 
 _自动生成 · 配置与脚本见 `ai_robotics_daily.py`。_
